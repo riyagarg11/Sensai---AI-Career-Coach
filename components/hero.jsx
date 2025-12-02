@@ -35,27 +35,27 @@ const HeroSection = () => {
 
                   </h1>
                   <p className="mx-auto max-w-[600px] text-muted-foreground md:text-xl">
-                      Advance your career with personalized guidance, interview prep, and AI-powered tools for job success.
+                      Advance your career with personalized guidance, interview preparation, and AI-powered tools for job success.
                   </p>
               </div>
 
               <div className="flex justify-center space-x-4">
-                  <Link href='/dashboard'>
+                  <Link href='/onboarding'>
                       <Button size="lg" className="px-8 ">
                           Get Started
                       </Button>
                   </Link>
-                  <Link href='/demo'>
+                  {/* <Link href='/demo'>
                       <Button size="lg" className="px-8" variant='outline'>
                           Watch Demo
                       </Button>
-                  </Link>
+                  </Link> */}
               </div>
                     
               <div className="hero-image-wrapper mt-5 md:mt-0">
                   <div ref={imageRef} className="hero-image">
                       <Image
-                          src  ={"/banner.png"}
+                          src={"/banner.jpg"}
                           width={1280}
                           height={720}
                           alt="Banner Sensai"
